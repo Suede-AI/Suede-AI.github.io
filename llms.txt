@@ -37,7 +37,7 @@ These notes are published in their canonical edition on suedeai.agency, Suede SE
 
 - [Suede Sing case study: from at most 5 users to 1,000+ across all platforms in about a week](https://suedeai.agency/field-notes/chatgpt-named-suede-sing)
 - [AI answers hand your buyers a shortlist. Here is how to get on it.](https://suedeai.agency/field-notes/ai-answer-shortlist)
-- [145 of 528: what Suede Voice's ChatGPT attribution tells a growth team](https://suedeai.agency/field-notes/chatgpt-play-attribution)
+- [662 of 1,369: current Suede Voice Google Play attribution through December 27](https://suedeai.agency/field-notes/chatgpt-play-attribution)
 - [When an AI assistant starts recommending you: the first moves that protect the mention](https://suedeai.agency/field-notes/protect-ai-recommendation)
 - [Tested on Suede's own apps first: why clients get GEO tactics that already worked](https://suedeai.agency/field-notes/tested-on-suede-apps-first)
 - [Why Suede tests one change at a time before it touches your site](https://suedeai.agency/field-notes/one-change-geo-tests)
