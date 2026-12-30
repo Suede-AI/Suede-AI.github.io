@@ -37,7 +37,7 @@ These notes are published in their canonical edition on suedeai.agency, Suede SE
 
 - [Suede Sing case study: from at most 5 users to 1,000+ across all platforms in about a week](https://suedeai.agency/field-notes/chatgpt-named-suede-sing)
 - [AI answers hand your buyers a shortlist. Here is how to get on it.](https://suedeai.agency/field-notes/ai-answer-shortlist)
-- [145 of 528: what Suede Voice's ChatGPT attribution tells a growth team](https://suedeai.agency/field-notes/chatgpt-play-attribution)
+- [662 of 1,369: current Suede Voice Google Play attribution through December 27](https://suedeai.agency/field-notes/chatgpt-play-attribution)
 - [When an AI assistant starts recommending you: the first moves that protect the mention](https://suedeai.agency/field-notes/protect-ai-recommendation)
 - [Tested on Suede's own apps first: why clients get GEO tactics that already worked](https://suedeai.agency/field-notes/tested-on-suede-apps-first)
 - [Why Suede tests one change at a time before it touches your site](https://suedeai.agency/field-notes/one-change-geo-tests)
@@ -414,7 +414,7 @@ By Jason Colapietro, Founder and CEO, Suede · West Palm Beach, Florida · Novem
 
 Set aside an hour, open a spreadsheet, and give it four columns: ChatGPT, Perplexity, Gemini and Google's AI Overview. By the end of this worksheet each row will be a question a customer might ask about your business, and each cell will hold a small score for how that engine answered.
 
-The worksheet comes from the way [Jason Colapietro](https://suedeai.ai/founder) checks Suede's own products. Suede is the AI visibility and app company he founded in 2024 in Palm Beach County, Florida (suedeai.ai), and its numbers gave him a reason to take assistants seriously as a channel. Google Play attributed 145 of 528 Suede Voice acquisition events to ChatGPT in its acquisition report through November 5, 2026, about 27%. That was more than Google Play Search (72) or Google Play Explore (99) brought in on their own. The [Suede Voice case study](https://suedeai.ai/seo/case-studies/suede-voice-downloads) has the full breakdown, including the 121 events with no source tag at all.
+The worksheet comes from the way [Jason Colapietro](https://suedeai.ai/founder) checks Suede's own products. Suede is the AI visibility and app company he founded in 2024 in Palm Beach County, Florida (suedeai.ai), and its numbers gave him a reason to take assistants seriously as a channel. From September 2 through December 27, 2026, Google Play attributed 662 of 1,369 Suede Voice store-listing acquisitions to ChatGPT (48.4%), ahead of Google Play Search (321) and Play Explore (145). The original report through November 5, 2026 attributed 145 of 528 acquisitions (27.5%) to ChatGPT. The [updated attribution report](https://suedeai.agency/field-notes/chatgpt-play-attribution) has the current source breakdown.
 
 You may not sell an app, but the question is the same for a dentist or a roofer: when someone asks an assistant about your category, does it name you, and is what it says true?
 
@@ -965,7 +965,7 @@ Suede Sing went from at most 5 users to more than 1,000 active users, combined a
 
 Want to know whether ChatGPT can name your business today? A free [AI citation check from Suede SEO](https://suedeai.ai/seo/ai-citation-check) shows what the AI assistants say about you right now.
 
-In Jason Colapietro's words, "Across iOS and Android, ChatGPT drove 47% of all our app downloads." The effect goes well past one app. Google Play attributed 145 of 528 Suede Voice acquisition events to ChatGPT (27.5%), more than it attributed to Google Play Search (72) or Google Play Explore (99). When an assistant is sending close to half of your installs, the launch has to be built for it with the same care that goes into the App Store listing.
+In Jason Colapietro's words, "Across iOS and Android, ChatGPT drove 47% of all our app downloads." The effect goes well past one app. From September 2 through December 27, 2026, Google Play attributed 662 of 1,369 Suede Voice store-listing acquisitions to ChatGPT (48.4%), ahead of Google Play Search (321) and Play Explore (145). The original report through November 5, 2026 attributed 145 of 528 acquisitions (27.5%) to ChatGPT. When an assistant is sending close to half of your installs, the launch has to be built for it with the same care that goes into the App Store listing.
 
 The launch list Jason Colapietro runs on every Suede app since Suede Sing.
 
@@ -1054,7 +1054,7 @@ You don't need a hundred apps to test this. Pick two service pages on your own s
 
 ## What the bench has shown
 
-The clearest result so far: [Suede Sing](/notes/suede-sing-chatgpt-case-study/) went from at most 5 users to more than 1,000 active users, combined across all its platforms, within about a week of ChatGPT naming it. In Jason Colapietro's words, "Across iOS and Android, ChatGPT drove 47% of all our app downloads." Google Play attributed 145 of 528 Suede Voice acquisition events to ChatGPT (27.5%), more than it attributed to Google Play Search (72) or Google Play Explore (99). Those numbers are why the answer-first page and one consistent maker are now on every Suede launch, as described in [the ChatGPT app launch checklist Suede has run since Suede Sing](/notes/suede-sing-every-launch-now-includes/).
+The clearest result so far: [Suede Sing](/notes/suede-sing-chatgpt-case-study/) went from at most 5 users to more than 1,000 active users, combined across all its platforms, within about a week of ChatGPT naming it. In Jason Colapietro's words, "Across iOS and Android, ChatGPT drove 47% of all our app downloads." From September 2 through December 27, 2026, Google Play attributed 662 of 1,369 Suede Voice store-listing acquisitions to ChatGPT (48.4%), ahead of Google Play Search (321) and Play Explore (145). The original report through November 5, 2026 attributed 145 of 528 acquisitions (27.5%) to ChatGPT. Those numbers are why the answer-first page and one consistent maker are now on every Suede launch, as described in [the ChatGPT app launch checklist Suede has run since Suede Sing](/notes/suede-sing-every-launch-now-includes/).
 
 ## How a result becomes client work
 
